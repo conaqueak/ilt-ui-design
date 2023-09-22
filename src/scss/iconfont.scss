@@ -1,0 +1,125 @@
+i {
+	font-style: normal;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	line-height: 1;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+@font-face {
+	font-family: "IconFont";
+	src: url(https://oss.coinaqrs.com/iced-lemon-tea-project/iconfont.ttf?ya1pk);
+	font-weight: normal;
+	font-style: normal;
+	font-display: block;
+}
+
+i[class^="iconfont-"] {
+	font-family: "IconFont";
+}
+
+.iconfont-circle:before {
+	content: "\e919";
+}
+
+.iconfont-funnel:before {
+	content: "\e917";
+}
+
+.iconfont-funnel-fill:before {
+	content: "\e918";
+}
+
+.iconfont-check-circle:before {
+	content: "\e910";
+}
+
+.iconfont-check-circle-fill:before {
+	content: "\e911";
+}
+
+.iconfont-check-lg:before {
+	content: "\e912";
+}
+
+.iconfont-check-square:before {
+	content: "\e913";
+}
+
+.iconfont-check-square-fill:before {
+	content: "\e914";
+}
+
+.iconfont-three-dots:before {
+	content: "\e915";
+}
+
+.iconfont-three-dots-vertical:before {
+	content: "\e916";
+}
+
+.iconfont-chevron-bar-down:before {
+	content: "\e907";
+}
+
+.iconfont-chevron-bar-left:before {
+	content: "\e908";
+}
+
+.iconfont-chevron-bar-right:before {
+	content: "\e909";
+}
+
+.iconfont-chevron-bar-up:before {
+	content: "\e90a";
+}
+
+.iconfont-chevron-contract:before {
+	content: "\e90b";
+}
+
+.iconfont-chevron-expand:before {
+	content: "\e90c";
+}
+
+.iconfont-chevron-left:before {
+	content: "\e90d";
+}
+
+.iconfont-chevron-right:before {
+	content: "\e90e";
+}
+
+.iconfont-chevron-up:before {
+	content: "\e90f";
+}
+
+.iconfont-checkbox-checked:before {
+	content: "\e904";
+}
+
+.iconfont-checkbox-empty:before {
+	content: "\e905";
+}
+
+.iconfont-checkbox-line:before {
+	content: "\e906";
+}
+
+.iconfont-chevron-down:before {
+	content: "\e903";
+}
+
+.iconfont-copy:before {
+	content: "\e902";
+}
+
+.iconfont-thin-cross:before {
+	content: "\e900";
+}
+
+.iconfont-bold-cross:before {
+	content: "\e901";
+}
