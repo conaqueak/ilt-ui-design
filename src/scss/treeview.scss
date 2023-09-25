@@ -1,0 +1,44 @@
+.iltui-treeview_node {
+    * {
+        transition: 0.1s all;
+    }
+    button {
+        display: flex;
+        align-items: center;
+        background: transparent;
+        cursor: pointer;
+    }
+    .selected {
+        fill: #ff8800;
+    }
+    .iltui-treeview_checkbox-icon {
+        font-size: 24px;
+    }
+    .iltui-treeview_expand-icon {
+        font-size: 18px;
+        transform: rotate(-90deg);
+        transition: 0.3s all;
+        &.expanded {
+            transform: none;
+        }
+    }
+}
+
+.iltui-treeview_root {
+    display: flex;
+    align-items: center;
+    height: 40px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    > *:not(:first-child) {
+        margin-left: 10px;
+    }
+    &:hover {
+        background-color: rgba(0, 0, 0, 0.1);
+    }
+}
+
+.iltui-treeview_children {
+    margin-left: 34px;
+}
