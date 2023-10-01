@@ -1,0 +1,58 @@
+.iltui-text-input {
+	position: relative;
+}
+
+.iltui-text-input_label {
+	position: absolute;
+	color: #909090;
+	font-size: 12px;
+	pointer-events: none;
+	transition: color 50ms;
+
+	&.focused {
+		color: #ff9900;
+	}
+}
+
+.iltui-text-input_field {
+	height: 45px;
+
+	&::before {
+		content: "";
+		position: absolute;
+		bottom: 0;
+		left: 0;
+		right: 0;
+		border-bottom: 1px solid rgba(0, 0, 0, 0.8);
+		transition:
+			border-bottom-color 50ms,
+			border-bottom 50ms;
+	}
+
+	&:hover::before {
+		border-bottom: 2px solid rgba(0, 0, 0, 0.8);
+	}
+
+	&::after {
+		content: "";
+		position: absolute;
+		bottom: 0;
+		left: 0;
+		right: 0;
+		border-bottom: 2px solid #ff9900;
+		transform: scaleX(0);
+		transition: transform 200ms;
+	}
+
+	&.focused::after {
+		transform: scaleX(1);
+	}
+}
+
+.iltui-text-input_content {
+	height: 30px;
+	width: 120px;
+	margin-top: 15px;
+	padding: 5px 5px;
+	outline: none;
+}
