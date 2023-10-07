@@ -1,0 +1,39 @@
+.iltui-pagination {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 50px;
+	width: 100%;
+
+	>*:not(:first-child) {
+		margin-left: 5px;
+	}
+}
+
+.iltui-pagination_button {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 32px !important;
+	min-width: 32px !important;
+	padding: 0 6px;
+	border-radius: 16px !important;
+	cursor: pointer;
+	transition: background-color 300ms;
+
+	&:hover {
+		background-color: rgba(0, 0, 0, .1);
+	}
+
+	&.currentPage {
+		background-color: rgba(0, 0, 0, .05);
+	}
+}
+
+.iltui-pagination_ellipsis {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 32px;
+	width: 32px;
+}
