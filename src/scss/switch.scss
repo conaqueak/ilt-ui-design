@@ -1,0 +1,48 @@
+.iltui-switch {
+	position: relative;
+	margin: 8px;
+}
+
+.iltui-switch_track {
+	display: flex;
+	align-items: center;
+	height: 26px;
+	min-width: 44px;
+	border-radius: 13px;
+	background-color: rgb(233, 233, 234);
+	transition: all 500ms cubic-bezier(0.4, 0, 0.2, 1);
+	cursor: pointer;
+
+	>* {
+		padding: 0 10px;
+	}
+
+	&.switch-on {
+		background-color: rgb(255, 174, 0);
+
+		* {
+			color: #ffffff;
+		}
+	}
+}
+
+.iltui-switch_thumb {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 50%;
+	height: 22px;
+	margin: 2px;
+	background-color: #ffffff;
+	border-radius: 16px;
+	box-shadow:
+		0px 2px 1px -1px rgba(0, 0, 0, 0.2),
+		0px 1px 1px 0px rgba(0, 0, 0, 0.14),
+		0px 1px 3px 0px rgba(0, 0, 0, 0.12);
+	transition: left 300ms;
+	cursor: pointer;
+
+	&.switch-on {
+		left: calc(50% - 2px * 2);
+	}
+}
