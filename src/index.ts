@@ -5,3 +5,4 @@ export { default as Select } from './components/Select';
 export { default as Card } from './components/Card';
 export { default as Pagination } from './components/Pagination';
 export { default as Switch } from './components/Switch';
+export { default as Checkbox } from './components/Checkbox';
